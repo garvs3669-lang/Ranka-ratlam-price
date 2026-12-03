@@ -1,0 +1,17 @@
+{
+  "name": "Ranka Ratlam Live",
+  "short_name": "Ranka Live",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101827",
+  "theme_color": "#101827",
+  "description": "Ranka Bullion Ratlam live gold and silver rates",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
